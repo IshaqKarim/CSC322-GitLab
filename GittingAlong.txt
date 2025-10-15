@@ -1,0 +1,37 @@
+mkdir -p ~/Desktop/GitLab
+cd ~/Desktop/GitLab
+cp /Users/ishaqkarim/labtask-06-IshaqKarim/HelloWorld.c .
+git init -b main
+git add HelloWorld.c
+git commit -m "Initial commit: Hello World"
+
+git remote add origin https://github.com/IshaqKarim/CSC322-GitLab.git
+git push -u origin main
+
+perl -pi -e 's/Hello,?\s*world/Hello Crool World!/i' HelloWorld.c
+git add HelloWorld.c
+git commit -m 'Main: say "Hello Crool World!"'
+git push
+
+git checkout -b Happy
+git push -u origin Happy
+perl -pi -e 's/Hello.*World!/Hello Happy World!/i' HelloWorld.c
+git add HelloWorld.c
+git commit -m 'Happy: say "Hello Happy World!"'
+git push
+
+git switch main
+perl -pi -e 's/Hello.*World!/Hello Very Crool World!/i' HelloWorld.c
+git add HelloWorld.c
+git commit -m 'Main: say "Hello Very Crool World!"'
+git push
+
+git merge Happy
+git add HelloWorld.c
+git commit -m 'Merge Happy into main; resolve to "Hello Very Happy World!"'
+git push
+
+perl -pi -e 's/Hello.*World!/Hello Crazy World!/i' HelloWorld.c
+git add HelloWorld.c
+git commit -m 'Main: say "Hello Crazy World!"'
+git push

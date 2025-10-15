@@ -1,0 +1,8 @@
+* 973dfd6 (HEAD -> main, origin/main) Main: say "Hello Crazy World!"
+*   3d6523c Merge Happy into main; resolve to "Hello Very Happy World!"
+|\  
+| * fc2375f (origin/Happy, Happy) Happy: say "Hello Happy World!"
+* | 6ee1471 Main: say "Hello Very Crool World!"
+|/  
+* fc7ff99 Main: say "Hello Crool World!"
+* 21869bf Initial commit: Hello World
